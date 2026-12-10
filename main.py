@@ -1,1 +1,1 @@
-print("kati")
+print("katidne;wdjcwkdknwmd") 
